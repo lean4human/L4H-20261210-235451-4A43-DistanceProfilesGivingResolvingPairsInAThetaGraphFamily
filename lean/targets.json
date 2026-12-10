@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-235451-4A43-DistanceProfilesGivingResolvingPairsInAThetaGraphFamily",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Take the graph with the three internally disjoint paths $u,a,b,v$, $u,c,d,v$, and $y_0,y_1,\\ldots,y_r$ with $y_0=u$ and $y_r=v$. Its edges are exactly the edges of these paths. Write $d_G(x,z)$ for the shortest-path distance and define the ordered profile of $x$ to be $(d_G(x,a),d_G(x,y_1))$. For each integer $r\\ge6$, and also for $r=2,4$, this profile map is injective, so $\\{a,y_1\\}$ resolves the graph.\n\nFor $r\\ge6$, the profiles at $(u,v,a,b,c,d)$ in that order are $(1,1),(2,4),(0,2),(1,3),(2,2),(3,3)$. For each integer $1\\le j\\le r-1$, the profile at $y_j$ is $(\\min(j+1,r-j+2),\\min(j-1,r-j+4))$.\n\nFor $r=2$, the profiles in order $(u,v,a,b,c,d,y_1)$ are $(1,1),(2,1),(0,2),(1,2),(2,2),(3,2),(2,0)$. For $r=4$, the profiles in order $(u,v,a,b,c,d,y_1,y_2,y_3)$ are $(1,1),(2,3),(0,2),(1,3),(2,2),(3,3),(2,0),(3,1),(3,2)$.",
+          "title": "Distance profiles giving resolving pairs in a theta-graph family",
+          "value": "An explicit pair of landmarks gives a distance certificate for the graphs used in the Laplacian-only separation family and for the other lengths in the same subfamily with metric dimension two.\n\nFor the distance to the first landmark, the two routes go through opposite terminals. For the distance to the second landmark, the routes stay on the third path or use a short path between the terminals. For lengths at least six, the proof splits the third-path profiles into index ranges according to which routes are shortest, then uses the coordinate differences and bounds to rule out collisions. Direct distance calculations verify the two smaller cases."
+        },
+        "zh": {
+          "statement": "取由三条内部顶点两两不交的路径 $u,a,b,v$、$u,c,d,v$ 和 $y_0,y_1,\\ldots,y_r$ 组成的图，其中 $y_0=u$、$y_r=v$。图的边恰为这三条路径的边。以 $d_G(x,z)$ 表示最短路径距离，把 $(d_G(x,a),d_G(x,y_1))$ 定义为 $x$ 的有序距离向量。对每个整数 $r\\ge6$，以及 $r=2,4$ 时，这个距离向量映射都是单射，故 $\\{a,y_1\\}$ 是分辨集。\n\n当 $r\\ge6$ 时，按 $(u,v,a,b,c,d)$ 顺序，各顶点的距离向量分别为 $(1,1),(2,4),(0,2),(1,3),(2,2),(3,3)$。对每个整数 $1\\le j\\le r-1$，顶点 $y_j$ 的距离向量为 $(\\min(j+1,r-j+2),\\min(j-1,r-j+4))$。\n\n当 $r=2$ 时，按 $(u,v,a,b,c,d,y_1)$ 顺序，距离向量分别为 $(1,1),(2,1),(0,2),(1,2),(2,2),(3,2),(2,0)$。当 $r=4$ 时，按 $(u,v,a,b,c,d,y_1,y_2,y_3)$ 顺序，距离向量分别为 $(1,1),(2,3),(0,2),(1,3),(2,2),(3,3),(2,0),(3,1),(3,2)$。",
+          "title": "一族 theta 图中给出分辨顶点对的距离轮廓",
+          "value": "这对显式地标给出了距离证书，既适用于只满足拉普拉斯等式的图族，也适用于同一子族中度量维数为二的其他长度。\n\n计算到第一个地标的距离时，两条路线分别经过不同的端点。计算到第二个地标的距离时，一条路线沿第三条路径行进，另一条则经过连接两个端点的一条短路径。长度至少为六时，证明按哪条路线最短将第三条路径上的距离向量分成若干下标区间，再用坐标差与取值范围排除重复。两个较小的情形通过直接计算距离验证。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 106–131, 133–149, 295–307, 374–384, 1135–1136",
+        "path": "README.md",
+        "prior_credit": "Haobo Ma and Wenlin Zhang give these landmarks and distance profiles. They credit Knor, Sedlar and Škrekovski for the metric classification and cite the later alternative proof by Benakli, Froitzheim and Martinez.",
+        "revision": "53151fe07b7aa6ead678099040a974eebe3d1f5b",
+        "sha256": "af105832a87b829b53edcc78379ca9c3fc325ea3bcd9758f72bcad493c57d0d2"
+      },
+      "state": "preparing",
+      "target_digest": "ebf7e2f3162924603c25779f1692d04f9d4d6e1174bc0598d32d8d274c16efa9"
+    }
+  }
 }
